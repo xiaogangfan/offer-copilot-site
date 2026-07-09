@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>隐私政策 · Offer Copilot</title>
+    <meta name="description" content="Offer Copilot 的本地优先隐私边界、BYOK 和跨平台数据说明。" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Offer Copilot 首页">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>Offer Copilot</span>
+      </a>
+      <nav class="top-nav" aria-label="主导航">
+        <a href="index.html#workflow">工作流</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="privacy.html" aria-current="page">隐私</a>
+        <a href="changelog.html">更新日志</a>
+        <a class="nav-download" href="download.html">下载</a>
+      </nav>
+    </header>
+
+    <main class="document-page">
+      <article class="document">
+        <p class="status-line">Privacy</p>
+        <h1>隐私政策</h1>
+
+        <section>
+          <h2>本地数据</h2>
+          <p>
+            简历、岗位、面试记录默认保存在本机 SQLite 数据库，不会上传到 Offer Copilot 自有云端，也不托管用户的完整简历库。
+          </p>
+        </section>
+
+        <section>
+          <h2>BYOK API Key</h2>
+          <p>
+            桌面版 API Key 使用 macOS Keychain 保存，SQLite 只保存 key reference 和掩码 preview。
+            输入框不会回填明文，也不会把 API Key 写入日志、诊断包或官网。
+          </p>
+        </section>
+
+        <section>
+          <h2>AI provider 边界</h2>
+          <p>
+            只有在用户触发 JD 解析、简历匹配、材料生成或面试准备等 AI 功能时，系统才会把必要上下文发送到当前配置的
+            Gemini、OpenAI、Agnes 或 custom provider。相关请求受用户所选 AI provider 的服务条款和隐私政策约束。
+          </p>
+        </section>
+
+        <section>
+          <h2>官网和购买</h2>
+          <p>
+            官网用于介绍产品、下载 DMG、展示更新日志和承载购买入口。未来接入购买服务时，付款和 License
+            校验会由第三方支付或 license provider 处理；官网不会保存求职工作台里的简历、岗位或面试正文。
+          </p>
+        </section>
+      </article>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>更新日志 · Offer Copilot</title>
+    <meta name="description" content="Offer Copilot 更新日志和当前 macOS、Windows beta 状态。" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Offer Copilot 首页">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>Offer Copilot</span>
+      </a>
+      <nav class="top-nav" aria-label="主导航">
+        <a href="index.html#workflow">工作流</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="privacy.html">隐私</a>
+        <a href="changelog.html" aria-current="page">更新日志</a>
+        <a class="nav-download" href="download.html">下载</a>
+      </nav>
+    </header>
+
+    <main class="document-page">
+      <article class="document">
+        <p class="status-line">Changelog</p>
+        <h1>更新日志</h1>
+
+        <section>
+          <h2>0.0.0 · Mac beta</h2>
+          <p>
+            当前版本完成 Electron 桌面壳、本地 API、SQLite app data 路径、BYOK 设置、macOS
+            Keychain 存储、Chrome extension localhost 导入、DMG 本地打包和 packaged app smoke。
+          </p>
+          <ul>
+            <li>DMG：`release/Offer Copilot-0.0.0-arm64.dmg`。</li>
+            <li>签名状态：ad-hoc 签名测试包，尚不是 Developer ID 正式签名。</li>
+            <li>发布状态：未 notarized，不建议直接公网分发给普通用户。</li>
+            <li>已验证：`hdiutil verify`、`codesign --verify`、Electron E2E、Chrome extension smoke。</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>下一步</h2>
+          <ul>
+            <li>接入 Developer ID Application certificate 和 notarization 凭证。</li>
+            <li>在真实招聘网站登录态页面做人工点击验证。</li>
+            <li>接入正式 License provider 和购买回调。</li>
+          </ul>
+        </section>
+      </article>
+    </main>
+  </body>
+</html>

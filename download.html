@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>下载 Offer Copilot</title>
+    <meta
+      name="description"
+      content="下载 Offer Copilot macOS DMG 和 Windows EXE beta 安装包。"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Offer Copilot 首页">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>Offer Copilot</span>
+      </a>
+      <nav class="top-nav" aria-label="主导航">
+        <a href="index.html#workflow">工作流</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="privacy.html">隐私</a>
+        <a href="changelog.html">更新日志</a>
+        <a class="nav-download" href="download.html" aria-current="page">下载</a>
+      </nav>
+    </header>
+
+    <main class="tab-page">
+      <section class="page-hero">
+        <p class="status-line">Download</p>
+        <h1>下载 Offer Copilot</h1>
+        <p>
+          macOS DMG 和 Windows EXE 都作为 beta 安装包提供。下载后按系统提示完成安装，API Key 仍保存在系统安全存储中。
+        </p>
+      </section>
+
+      <section class="download-grid" aria-label="Download options">
+        <article class="download-card primary-download">
+          <span class="plan-badge">macOS beta</span>
+          <h2>Apple Silicon DMG</h2>
+          <p>适用于当前 arm64 beta。下载后按系统提示安装，首次打开可能需要在系统设置里确认来源。</p>
+          <a
+            class="button primary"
+            href="https://github.com/xiaogangfan/offer-copilot-downloads/releases/download/v0.0.0-beta.1/Offer.Copilot-0.0.0-arm64.dmg"
+          >
+            下载 macOS beta
+          </a>
+          <ul class="feature-list">
+            <li>本地 SQLite 保存简历、岗位和面试记录</li>
+            <li>API Key 使用 macOS Keychain 保存</li>
+            <li>Chrome extension 通过 localhost 导入 JD</li>
+            <li>当前仍是 beta 测试包</li>
+          </ul>
+        </article>
+
+        <article class="download-card">
+          <span class="plan-badge">Windows beta</span>
+          <h2>Windows EXE</h2>
+          <p>适用于 Windows x64 beta。下载后运行 EXE 安装包，首次配置会把 API Key 存入 Windows Credential Manager。</p>
+          <a
+            class="button secondary"
+            href="https://github.com/xiaogangfan/offer-copilot-downloads/releases/download/v0.0.0-beta.1/Offer.Copilot-0.0.0-x64.exe"
+          >
+            下载 Windows EXE
+          </a>
+          <ul class="feature-list">
+            <li>API Key 使用 Windows Credential Manager 保存</li>
+            <li>支持 BYOK provider 配置</li>
+            <li>同样使用本地数据存储策略</li>
+            <li>当前仍是 beta 测试包</li>
+          </ul>
+        </article>
+      </section>
+
+      <section class="pricing-note">
+        <div>
+          <h2>下载前先看价格边界</h2>
+          <p>
+            beta 可免费试用。正式收费会提供 Pro 月付和 Unlimited (BYOK) 一次性方案，AI 调用成本会在 Pricing 页面写清楚。
+          </p>
+        </div>
+        <a class="button secondary" href="pricing.html">查看 Pricing</a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>Offer Copilot</span>
+      <span>macOS 和 Windows 的本地优先 AI 求职工作台</span>
+      <a href="privacy.html">隐私政策</a>
+    </footer>
+  </body>
+</html>

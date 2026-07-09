@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Offer Copilot</title>
+    <meta
+      name="description"
+      content="Offer Copilot 是面向 macOS 和 Windows 的本地优先 AI 求职工作台，帮助你从岗位页面生成定制简历、Cover Letter 和面试准备。"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Offer Copilot 首页">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>Offer Copilot</span>
+      </a>
+      <nav class="top-nav" aria-label="主导航">
+        <a href="#workflow">工作流</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="#privacy">隐私</a>
+        <a href="changelog.html">更新日志</a>
+        <a class="nav-download" href="download.html">下载</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" aria-label="Offer Copilot">
+        <div class="hero-copy">
+          <p class="status-line">macOS 和 Windows 的 AI 求职工作台</p>
+          <h1 aria-label="从岗位页面到面试准备">
+            <span>从岗位页面到</span>
+            <span>面试准备</span>
+          </h1>
+          <p class="hero-subtitle">建立一次职业档案，让 AI 为每个岗位生成定制简历、Cover Letter 和面试准备。</p>
+          <div class="hero-actions">
+            <a class="button primary" href="download.html">下载 macOS beta</a>
+            <a class="button secondary" href="pricing.html">查看 Pricing</a>
+          </div>
+        </div>
+
+        <figure class="product-stage">
+          <div class="window-bar" aria-hidden="true">
+            <strong>真实产品预览</strong>
+          </div>
+          <img
+            src="assets/offer-copilot-settings.png"
+            alt="Offer Copilot 设置页截图，展示 OpenAI provider、Keychain 密钥状态和本地工作台导航"
+          />
+        </figure>
+      </section>
+
+      <section class="trust-strip" aria-label="本地优先边界">
+        <article>
+          <strong>Local SQLite</strong>
+          <span>简历、岗位和面试记录默认保存在本机。</span>
+        </article>
+        <article>
+          <strong>Keychain / Credential Manager</strong>
+          <span>API Key 存入系统安全存储，不写进日志。</span>
+        </article>
+        <article>
+          <strong>BYOK provider</strong>
+          <span>Gemini、OpenAI、Agnes 或 custom endpoint。</span>
+        </article>
+        <article>
+          <strong>localhost 导入</strong>
+          <span>Chrome extension 只把 JD 带回桌面工作台。</span>
+        </article>
+      </section>
+
+      <section class="workflow" id="workflow">
+        <div class="section-copy">
+          <h2>建立一次职业档案，适配每一个岗位</h2>
+          <p>从岗位页面导入 JD，Offer Copilot 用同一份 profile 生成匹配分析、定制材料和面试准备。</p>
+        </div>
+        <div class="workflow-lanes" aria-label="工作流">
+          <article>
+            <span>Capture</span>
+            <h3>捕获任意岗位页面</h3>
+            <p>通过 Chrome extension 或粘贴 JD，把 Greenhouse、Lever、Workday 等招聘页信息带回桌面工作台。</p>
+          </article>
+          <article>
+            <span>Profile</span>
+            <h3>建立一次职业档案</h3>
+            <p>导入简历和经历事实，统一整理技能、项目、教育背景和求职偏好，后续不用反复重填。</p>
+          </article>
+          <article>
+            <span>Tailor</span>
+            <h3>为每个岗位生成申请包</h3>
+            <p>基于 JD 和 profile 生成定制简历、Cover Letter、recruiter email 和 referral 问答。</p>
+          </article>
+          <article>
+            <span>Interview</span>
+            <h3>把面试准备接上投递</h3>
+            <p>根据岗位要求和你的经历生成问题清单、复习计划、模拟面试记录和复盘材料。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="privacy-panel" id="privacy">
+        <div>
+          <h2>隐私边界写在产品结构里</h2>
+          <p>
+            Offer Copilot 不做云端简历库。官网用于介绍产品、下载 DMG、展示更新日志和承载购买入口；
+            求职工作台里的核心数据默认留在你的设备上。
+          </p>
+        </div>
+        <div class="privacy-list">
+          <article>
+            <h3>不托管你的 API Key</h3>
+            <p>桌面版 API Key 使用 macOS Keychain 或 Windows Credential Manager 保存，SQLite 只保存引用和掩码 preview。</p>
+          </article>
+          <article>
+            <h3>不替你触发投递</h3>
+            <p>插件用于读取当前招聘页 JD，不点击 Apply、投递、立即沟通等外部动作。</p>
+          </article>
+          <article>
+            <h3>不把简历库上传到自有云端</h3>
+            <p>简历、岗位、面试记录默认保存在本机 SQLite，AI 调用由你选择的 provider 处理。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="purchase" id="purchase">
+        <div>
+          <h2>购买入口</h2>
+          <p>Pricing 已拆成独立页面，beta 期间先用试用收集反馈，正式销售前再接 Lemon Squeezy、Polar、Stripe Payment Link 或 Gumroad。</p>
+        </div>
+        <a class="button secondary" href="pricing.html">
+          查看 Pricing
+        </a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>Offer Copilot</span>
+      <span>macOS 和 Windows 的本地优先 AI 求职工作台</span>
+      <a href="privacy.html">隐私政策</a>
+    </footer>
+  </body>
+</html>
