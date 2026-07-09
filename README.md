@@ -4,6 +4,9 @@ Static Cloudflare Pages site for Offer Copilot.
 
 Detailed free deployment plan: `../docs/WEBSITE_FREE_DEPLOYMENT_PLAN.md`.
 
+Live free preview: `https://xiaogangfan.github.io/offer-copilot-site/`.
+Release assets: `https://github.com/xiaogangfan/offer-copilot-downloads/releases/tag/v0.0.0-beta.1`.
+
 ## Local preview
 
 ```bash
